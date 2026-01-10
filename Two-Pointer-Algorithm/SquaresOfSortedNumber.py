@@ -1,0 +1,18 @@
+# LeetCode 977
+# https://leetcode.com/problems/squares-of-a-sorted-array/description/
+def sortedSquares(nums):
+    left = 0
+    right = len(nums) - 1
+    
+    result = []
+
+    while left <= right:
+        if nums[left] ** 2 > nums[right] ** 2:
+            result.append(nums[left] ** 2)
+            left += 1
+        else:
+            result.append(nums[right] ** 2)
+            right -= 1
+    result.reverse()
+
+    return result
