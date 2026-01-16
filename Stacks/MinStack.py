@@ -1,3 +1,5 @@
+# LeetCode 155
+# https://leetcode.com/problems/min-stack/
 class MinStack:
     def __init__(self):
         self.stk = []
