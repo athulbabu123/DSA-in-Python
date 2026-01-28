@@ -29,4 +29,25 @@ Input :
 Output :
 6
 '''
+def monkeyGroovingProblem(monkeys):
+    positions = {}
+    original_monkeys = monkeys[::]
+    n = len(monkeys)
+    for i in range(n):
+        positions[i] = monkeys[i]-1
+    
+    rounds = [0] * n
+    seconds = 0
+    while True:
+        for j in range(n):
+            rounds[positions[j]] = monkeys[j]
+        seconds += 1
+        if rounds == original_monkeys:
+            break
+        else:
+            monkeys = rounds[::]
+            rounds = [0] * n
+    return seconds
 
+monkeys = [3,6,5,4,1,2]
+print(monkeyGroovingProblem(monkeys))
