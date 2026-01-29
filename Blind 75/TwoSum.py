@@ -1,5 +1,6 @@
 # LeetCode 1
 # https://leetcode.com/problems/two-sum/description/
+# HashMap
 def twoSum(nums, target):
     d = {} # This is our hashmap
 
