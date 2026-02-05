@@ -1,6 +1,8 @@
 # LeetCode 15
 # https://leetcode.com/problems/3sum/description/
-# Binary Search
+# Two Pointer
+# Solution Link(video) https://www.youtube.com/watch?v=TBePcj8DgxM
+
 def threeSum(nums):
     # We are going to iterate over each element and find the triplets that add to 0
     # Initially our ans will be an empty list

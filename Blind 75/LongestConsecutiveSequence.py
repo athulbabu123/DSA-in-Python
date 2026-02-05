@@ -1,6 +1,7 @@
 # LeetCode 128
 # https://leetcode.com/problems/longest-consecutive-sequence/description/
 # HashSets
+# Solution Link(video) https://www.youtube.com/watch?v=joIEdeOGqjQ
 
 def longestConsecutive(nums):
     # We need to return the length of longest consecutive sequence in nums array irrespective of the order.

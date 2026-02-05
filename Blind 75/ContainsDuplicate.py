@@ -1,6 +1,8 @@
 # LeetCode 217
 # https://leetcode.com/problems/contains-duplicate/description/
 # HashSet
+# Solution Link(video) https://www.youtube.com/watch?v=a1_r3cLQ6wg
+
 def containsDuplicate(nums):
     s = set(nums)
     return len(s) != len(nums)

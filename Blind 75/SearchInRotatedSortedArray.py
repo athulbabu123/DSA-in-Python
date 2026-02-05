@@ -1,6 +1,7 @@
 # LeetCode 33
 # https://leetcode.com/problems/search-in-rotated-sorted-array/
 # Binary Search
+# Solution Link(video) https://www.youtube.com/watch?v=4Ik1nCLjwcI
 
 def search(nums,target):
     # We try to find the pivot position from where the rotation happens. In other words, find the position of min element in the array. Then perform 2 binary search - 1 from start till pivot and 2 from pivot till end of array. If the first one returns -1 return the second one as answer

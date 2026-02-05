@@ -1,6 +1,7 @@
 # LeetCode 238
 # https://leetcode.com/problems/product-of-array-except-self/description/
 # Arrays
+# Solution Link(video) https://www.youtube.com/watch?v=bNvIQI2wAjk&list=PLot-Xpze53ldVwtstag2TL4HQhAnC8ATf&index=5
 
 
 # The below method uses extra memory space, so here is a better solution

@@ -1,6 +1,7 @@
 # LeetCode 153
 # https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/
 # Binary Search
+# Solution Link(video) https://www.youtube.com/watch?v=H2U24n4bcQQ
 
 def findMin(nums):
     # We perform binary search, but since we don't have a target to compare and also the arrays is rotated sorted array, we use nums[m] and nums[r] to find min element

@@ -1,6 +1,8 @@
 # LeetCode 121
 # https://leetcode.com/problems/best-time-to-buy-and-sell-stock/description/
 # Sliding Window - 2 Pointers
+# Solution Link(video) https://www.youtube.com/watch?v=1pkOgXD63yU&list=PLot-Xpze53ldVwtstag2TL4HQhAnC8ATf&index=2
+
 def maxProfit(prices):
     # We are using the 2 pointer approach
     # Initially we set l = 0 and r = 1 - l is for buying and r is for selling price
